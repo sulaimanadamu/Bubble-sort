@@ -34,6 +34,8 @@ def bubble_sort(array)
     return sorted_collector
 end
 
+# For Testing the algorithm.
+
 p bubble_sort([4,3,78,2,0,2])
 p bubble_sort([1,2,78])
        
